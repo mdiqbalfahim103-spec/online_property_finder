@@ -1,0 +1,13 @@
+{
+  "name": "corelogic-property-finder",
+  "version": "1.0.0",
+  "description": "Corelogic Online Property Finder - Full Stack Runner",
+  "scripts": {
+    "dev": "./run.sh",
+    "start": "./run.sh",
+    "build": "npm --prefix frontend run build"
+  },
+  "keywords": ["real-estate", "django", "react", "corelogic"],
+  "author": "Corelogic",
+  "license": "MIT"
+}
