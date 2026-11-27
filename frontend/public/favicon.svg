@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <!-- Rounded Terracotta Canvas / Background (#D95A32) -->
+  <rect width="64" height="64" rx="16" fill="#D95A32"/>
+  
+  <!-- Subtle inner gradient shine for modern tactile feel -->
+  <rect width="64" height="64" rx="16" fill="url(#rf-grad)" opacity="0.12"/>
+  
+  <!-- Architectural Geometric Roof & R Emblem in Crisp White (#FFFFFF) -->
+  <g fill="#FFFFFF">
+    <!-- Roof Peak Accent line/gable -->
+    <path d="M32 10.5L13.5 24.5C12.8 25.0 12.5 25.9 12.8 26.7C13.2 27.5 14.0 28 14.8 28H19V49C19 50.66 20.34 52 22 52H29C30.66 52 32 50.66 32 49V39H34.5L43.8 51.4C44.4 52.2 45.4 52.6 46.4 52.6C47.0 52.6 47.6 52.4 48.2 52.0C49.4 51.1 49.7 49.4 48.8 48.2L40.8 37.5C45.2 36.2 48.5 32.2 48.5 27.2C48.5 21.0 43.5 16 37.2 16H32L32 10.5ZM26 23H37.2C39.5 23 41.5 24.9 41.5 27.2C41.5 29.5 39.5 31.5 37.2 31.5H26V23Z" />
+    <!-- Clean Chimney / Modern Geometric Finial -->
+    <rect x="42" y="12" width="4.5" height="7.5" rx="1.5" />
+  </g>
+
+  <!-- Gradients Definition -->
+  <defs>
+    <linearGradient id="rf-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="1"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+</svg>
